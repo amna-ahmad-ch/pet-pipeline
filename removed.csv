@@ -1,0 +1,51 @@
+removed_id,kept_id,reason
+11,49,+tag copy of the same lead
+14,,junk or test row
+22,185,+tag copy of the same lead
+25,228,"same person, email missing @"
+59,195,"same person, email missing @"
+71,41,"same person, email missing @"
+84,42,same email and name
+90,9,same email and name
+93,124,"same person, email missing @"
+100,247,"same person, email missing @"
+101,163,+tag copy of the same lead
+105,215,+tag copy of the same lead
+107,24,same email and name
+119,83,same email and name
+122,44,same email and name
+127,98,same email and name
+132,110,same email and name
+142,250,+tag copy of the same lead
+145,34,same email and name
+147,,junk or test row
+153,58,same email and name
+158,125,"same person, email missing @"
+160,,move date missing or before 2026-11-01
+169,135,same email and name
+174,54,same email and name
+184,,move date missing or before 2026-11-01
+186,,junk or test row
+187,80,same email and name
+219,41,same email and name
+220,172,same email and name
+225,108,+tag copy of the same lead
+236,64,same email and name
+241,45,same email and name
+242,137,"same person, email missing @"
+243,66,same email and name
+245,3,same email and name
+249,240,same email and name
+253,149,same email and name
+257,287,+tag copy of the same lead
+261,36,same email and name
+265,233,"same person, email missing @"
+270,210,+tag copy of the same lead
+271,,move date missing or before 2026-11-01
+273,201,same email and name
+275,203,same email and name
+277,173,same email and name
+280,151,same email and name
+282,37,same email and name
+293,69,same email and name
+296,63,same email and name
